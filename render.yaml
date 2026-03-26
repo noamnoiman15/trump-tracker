@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: trump-tracker
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python tracker.py
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: 8664987113:AAEwuYXjRUa8rwC7oKN_XxD-EGAT5xm_CEc
+      - key: TELEGRAM_CHAT_ID
+        value: "1087051080"
